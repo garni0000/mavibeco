@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+
+# Sitemap (à ajouter quand votre site est en ligne)
+# Sitemap: https://votre-domaine.com/sitemap.xml
+
+# Fichiers à ne pas indexer
+Disallow: /server.log
+Disallow: /*.log
+
+# Crawl-delay (optionnel)
+Crawl-delay: 1
